@@ -1,0 +1,31 @@
+# Variáveis de ambiente (credenciais reais nunca devem ser versionadas)
+.env
+.env.*
+!.env.example
+
+# Java / build
+*.class
+*.jar
+*.war
+*.log
+target/
+build/
+out/
+bin/
+.gradle/
+
+# IDEs e editores
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Docker (dados locais de volumes)
+docker-data/
