@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="640" height="420" viewBox="0 0 640 420" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif" font-size="8.5" fill="#000">
+  <defs>
+    <marker id="mSq" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z"/></marker>
+    <marker id="mSr" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10" fill="none" stroke="#000"/></marker>
+  </defs>
+  <!-- cabeçalhos -->
+  <g fill="none" stroke="#000">
+    <circle cx="40" cy="12" r="6"/><line x1="40" y1="18" x2="40" y2="32"/><line x1="32" y1="23" x2="48" y2="23"/><line x1="40" y1="32" x2="34" y2="42"/><line x1="40" y1="32" x2="46" y2="42"/>
+  </g>
+  <g fill="#fff" stroke="#000">
+    <rect x="88" y="10" width="84" height="34"/><rect x="183" y="10" width="84" height="34"/><rect x="278" y="10" width="84" height="34"/>
+    <rect x="373" y="10" width="84" height="34"/><rect x="468" y="10" width="84" height="34"/><rect x="553" y="10" width="84" height="34"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="40" y="54">Cliente</text>
+    <text x="130" y="24">:Tela</text><text x="130" y="36">Abertura</text>
+    <text x="225" y="24">:Solicitacao</text><text x="225" y="36">Controller</text>
+    <text x="320" y="24">:Solicitacao</text><text x="320" y="36">Service</text>
+    <text x="415" y="24">:Sla</text><text x="415" y="36">Service</text>
+    <text x="510" y="24">:Solicitacao</text><text x="510" y="36">Repository</text>
+    <text x="595" y="24">:Notificacao</text><text x="595" y="36">Service</text>
+  </g>
+  <g stroke="#000" stroke-dasharray="3 3">
+    <line x1="40" y1="58" x2="40" y2="410"/><line x1="130" y1="44" x2="130" y2="410"/><line x1="225" y1="44" x2="225" y2="410"/>
+    <line x1="320" y1="44" x2="320" y2="410"/><line x1="415" y1="44" x2="415" y2="410"/><line x1="510" y1="44" x2="510" y2="410"/><line x1="595" y1="44" x2="595" y2="410"/>
+  </g>
+  <!-- ativações -->
+  <g fill="#fff" stroke="#000">
+    <rect x="126" y="76" width="8" height="300"/><rect x="221" y="102" width="8" height="250"/><rect x="316" y="128" width="8" height="200"/>
+    <rect x="411" y="180" width="8" height="26"/><rect x="506" y="232" width="8" height="26"/><rect x="591" y="284" width="8" height="20"/>
+  </g>
+  <!-- mensagens -->
+  <g stroke="#000">
+    <line x1="40" y1="80" x2="125" y2="80" marker-end="url(#mSq)"/>
+    <line x1="134" y1="106" x2="220" y2="106" marker-end="url(#mSq)"/>
+    <line x1="229" y1="132" x2="315" y2="132" marker-end="url(#mSq)"/>
+    <polyline points="324,150 345,150 345,164 325,164" fill="none" marker-end="url(#mSq)"/>
+    <line x1="324" y1="184" x2="410" y2="184" marker-end="url(#mSq)"/>
+    <line x1="411" y1="204" x2="325" y2="204" stroke-dasharray="4 3" marker-end="url(#mSr)"/>
+    <line x1="324" y1="236" x2="505" y2="236" marker-end="url(#mSq)"/>
+    <line x1="506" y1="256" x2="325" y2="256" stroke-dasharray="4 3" marker-end="url(#mSr)"/>
+    <line x1="324" y1="288" x2="590" y2="288" marker-end="url(#mSq)"/>
+    <line x1="316" y1="324" x2="230" y2="324" stroke-dasharray="4 3" marker-end="url(#mSr)"/>
+    <line x1="221" y1="348" x2="135" y2="348" stroke-dasharray="4 3" marker-end="url(#mSr)"/>
+    <line x1="126" y1="372" x2="41" y2="372" stroke-dasharray="4 3" marker-end="url(#mSr)"/>
+  </g>
+  <g>
+    <text x="44" y="76">1: preencher e enviar</text>
+    <text x="138" y="102">2: POST /solicitacoes</text>
+    <text x="233" y="128">3: abrir(dados, usuario)</text>
+    <text x="350" y="160">4: validar campos e prioridade (RN04)</text>
+    <text x="328" y="180">5: calcularPrazos(prioridade)</text>
+    <text x="345" y="200">6: prazos</text>
+    <text x="328" y="232">7: salvar(solicitacao)</text>
+    <text x="345" y="252">8: solicitação com protocolo</text>
+    <text x="328" y="284">9: publicar(SolicitacaoAberta) - assíncrono</text>
+    <text x="238" y="320">10: protocolo</text>
+    <text x="140" y="344">11: 201 Created</text>
+    <text x="48" y="368">12: exibir protocolo</text>
+  </g>
+</svg>

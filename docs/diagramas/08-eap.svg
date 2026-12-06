@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="580" height="414" viewBox="0 0 580 414" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif" font-size="9" fill="#000">
+  <rect x="0.5" y="0.5" width="300" height="26" fill="#fff" stroke="#000"/>
+  <text x="150" y="17.5" text-anchor="middle" font-weight="700" font-size="10">1 SELTAEB - Sistema de Gestão de Chamados</text>
+  <line x1="15" y1="27" x2="15" y2="396" stroke="#000"/>
+  <line x1="15" y1="56" x2="30" y2="56" stroke="#000"/>
+  <line x1="170" y1="56" x2="382" y2="56" stroke="#000"/>
+  <rect x="30.5" y="44.5" width="140" height="24" fill="#fff" stroke="#000"/>
+  <text x="36" y="60" font-weight="700">1.1 Gerenciamento</text>
+  <rect x="184.5" y="44.5" width="94" height="24" fill="#fff" stroke="#000"/>
+  <text x="231" y="60" text-anchor="middle" font-size="8.3">Plano e cronograma</text>
+  <rect x="283.5" y="44.5" width="94" height="24" fill="#fff" stroke="#000"/>
+  <text x="330" y="60" text-anchor="middle" font-size="8.3">Acompanhamento</text>
+  <rect x="382.5" y="44.5" width="94" height="24" fill="#fff" stroke="#000"/>
+  <text x="429" y="60" text-anchor="middle" font-size="8.3">Reuniões</text>
+  <line x1="15" y1="90" x2="30" y2="90" stroke="#000"/>
+  <line x1="170" y1="90" x2="481" y2="90" stroke="#000"/>
+  <rect x="30.5" y="78.5" width="140" height="24" fill="#fff" stroke="#000"/>
+  <text x="36" y="94" font-weight="700">1.2 Análise e design</text>
+  <rect x="184.5" y="78.5" width="94" height="24" fill="#fff" stroke="#000"/>
+  <text x="231" y="94" text-anchor="middle" font-size="8.3">Revisão requisitos</text>
+  <rect x="283.5" y="78.5" width="94" height="24" fill="#fff" stroke="#000"/>
+  <text x="330" y="94" text-anchor="middle" font-size="8.3">Modelo de dados</text>
+  <rect x="382.5" y="78.5" width="94" height="24" fill="#fff" stroke="#000"/>
+  <text x="429" y="94" text-anchor="middle" font-size="8.3">Protótipos</text>
+  <rect x="481.5" y="78.5" width="94" height="24" fill="#fff" stroke="#000"/>
+  <text x="528" y="94" text-anchor="middle" font-size="8.3">ADRs</text>
+  <line x1="15" y1="124" x2="30" y2="124" stroke="#000"/>
+  <line x1="170" y1="124" x2="382" y2="124" stroke="#000"/>
+  <rect x="30.5" y="112.5" width="140" height="24" fill="#fff" stroke="#000"/>
+  <text x="36" y="128" font-weight="700">1.3 Infraestrutura</text>
+  <rect x="184.5" y="112.5" width="94" height="24" fill="#fff" stroke="#000"/>
+  <text x="231" y="128" text-anchor="middle" font-size="8.3">Repositório</text>
+  <rect x="283.5" y="112.5" width="94" height="24" fill="#fff" stroke="#000"/>
+  <text x="330" y="128" text-anchor="middle" font-size="8.3">Docker Compose</text>
+  <rect x="382.5" y="112.5" width="94" height="24" fill="#fff" stroke="#000"/>
+  <text x="429" y="128" text-anchor="middle" font-size="8.3">Pipeline de CI</text>
+  <line x1="15" y1="158" x2="30" y2="158" stroke="#000"/>
+  <line x1="170" y1="158" x2="382" y2="158" stroke="#000"/>
+  <rect x="30.5" y="146.5" width="140" height="24" fill="#fff" stroke="#000"/>
+  <text x="36" y="162" font-weight="700">1.4 Migração de dados</text>
+  <rect x="184.5" y="146.5" width="94" height="24" fill="#fff" stroke="#000"/>
+  <text x="231" y="162" text-anchor="middle" font-size="8.3">Mapeamento</text>
+  <rect x="283.5" y="146.5" width="94" height="24" fill="#fff" stroke="#000"/>
+  <text x="330" y="162" text-anchor="middle" font-size="8.3">Importação</text>
+  <rect x="382.5" y="146.5" width="94" height="24" fill="#fff" stroke="#000"/>
+  <text x="429" y="162" text-anchor="middle" font-size="8.3">Validação</text>
+  <line x1="15" y1="192" x2="30" y2="192" stroke="#000"/>
+  <line x1="170" y1="192" x2="481" y2="192" stroke="#000"/>
+  <rect x="30.5" y="180.5" width="140" height="24" fill="#fff" stroke="#000"/>
+  <text x="36" y="196" font-weight="700">1.5 Usuários e permissões</text>
+  <rect x="184.5" y="180.5" width="94" height="24" fill="#fff" stroke="#000"/>
+  <text x="231" y="196" text-anchor="middle" font-size="8.3">Cadastro (RF01)</text>
+  <rect x="283.5" y="180.5" width="94" height="24" fill="#fff" stroke="#000"/>
+  <text x="330" y="196" text-anchor="middle" font-size="8.3">Login (RF07)</text>
+  <rect x="382.5" y="180.5" width="94" height="24" fill="#fff" stroke="#000"/>
+  <text x="429" y="196" text-anchor="middle" font-size="8.3">Perfis (RF06)</text>
+  <rect x="481.5" y="180.5" width="94" height="24" fill="#fff" stroke="#000"/>
+  <text x="528" y="196" text-anchor="middle" font-size="8.3">Auditoria</text>
+  <line x1="15" y1="226" x2="30" y2="226" stroke="#000"/>
+  <line x1="170" y1="226" x2="481" y2="226" stroke="#000"/>
+  <rect x="30.5" y="214.5" width="140" height="24" fill="#fff" stroke="#000"/>
+  <text x="36" y="230" font-weight="700">1.6 Solicitações</text>
+  <rect x="184.5" y="214.5" width="94" height="24" fill="#fff" stroke="#000"/>
+  <text x="231" y="230" text-anchor="middle" font-size="8.3">Abertura (RF02)</text>
+  <rect x="283.5" y="214.5" width="94" height="24" fill="#fff" stroke="#000"/>
+  <text x="330" y="230" text-anchor="middle" font-size="8.3">Consulta (RF03)</text>
+  <rect x="382.5" y="214.5" width="94" height="24" fill="#fff" stroke="#000"/>
+  <text x="429" y="230" text-anchor="middle" font-size="8.3">Status (RF04)</text>
+  <rect x="481.5" y="214.5" width="94" height="24" fill="#fff" stroke="#000"/>
+  <text x="528" y="230" text-anchor="middle" font-size="8.3">Atribuição (RF08)</text>
+  <line x1="15" y1="260" x2="30" y2="260" stroke="#000"/>
+  <line x1="170" y1="260" x2="481" y2="260" stroke="#000"/>
+  <rect x="30.5" y="248.5" width="140" height="24" fill="#fff" stroke="#000"/>
+  <text x="36" y="264" font-weight="700">1.7 SLA e notificações</text>
+  <rect x="184.5" y="248.5" width="94" height="24" fill="#fff" stroke="#000"/>
+  <text x="231" y="264" text-anchor="middle" font-size="8.3">Prazos (RF10)</text>
+  <rect x="283.5" y="248.5" width="94" height="24" fill="#fff" stroke="#000"/>
+  <text x="330" y="264" text-anchor="middle" font-size="8.3">Agendador</text>
+  <rect x="382.5" y="248.5" width="94" height="24" fill="#fff" stroke="#000"/>
+  <text x="429" y="264" text-anchor="middle" font-size="8.3">WebSocket</text>
+  <rect x="481.5" y="248.5" width="94" height="24" fill="#fff" stroke="#000"/>
+  <text x="528" y="264" text-anchor="middle" font-size="8.3">E-mail (RF11)</text>
+  <line x1="15" y1="294" x2="30" y2="294" stroke="#000"/>
+  <line x1="170" y1="294" x2="283" y2="294" stroke="#000"/>
+  <rect x="30.5" y="282.5" width="140" height="24" fill="#fff" stroke="#000"/>
+  <text x="36" y="298" font-weight="700">1.8 Relatórios</text>
+  <rect x="184.5" y="282.5" width="94" height="24" fill="#fff" stroke="#000"/>
+  <text x="231" y="298" text-anchor="middle" font-size="8.3">Filtros</text>
+  <rect x="283.5" y="282.5" width="94" height="24" fill="#fff" stroke="#000"/>
+  <text x="330" y="298" text-anchor="middle" font-size="8.3">PDF e Excel (RF05)</text>
+  <line x1="15" y1="328" x2="30" y2="328" stroke="#000"/>
+  <line x1="170" y1="328" x2="382" y2="328" stroke="#000"/>
+  <rect x="30.5" y="316.5" width="140" height="24" fill="#fff" stroke="#000"/>
+  <text x="36" y="332" font-weight="700">1.9 Interface web</text>
+  <rect x="184.5" y="316.5" width="94" height="24" fill="#fff" stroke="#000"/>
+  <text x="231" y="332" text-anchor="middle" font-size="8.3">Telas 1 a 4</text>
+  <rect x="283.5" y="316.5" width="94" height="24" fill="#fff" stroke="#000"/>
+  <text x="330" y="332" text-anchor="middle" font-size="8.3">Ligação com a API</text>
+  <rect x="382.5" y="316.5" width="94" height="24" fill="#fff" stroke="#000"/>
+  <text x="429" y="332" text-anchor="middle" font-size="8.3">Acessibilidade</text>
+  <line x1="15" y1="362" x2="30" y2="362" stroke="#000"/>
+  <line x1="170" y1="362" x2="481" y2="362" stroke="#000"/>
+  <rect x="30.5" y="350.5" width="140" height="24" fill="#fff" stroke="#000"/>
+  <text x="36" y="366" font-weight="700">1.10 Testes e qualidade</text>
+  <rect x="184.5" y="350.5" width="94" height="24" fill="#fff" stroke="#000"/>
+  <text x="231" y="366" text-anchor="middle" font-size="8.3">Plano de testes</text>
+  <rect x="283.5" y="350.5" width="94" height="24" fill="#fff" stroke="#000"/>
+  <text x="330" y="366" text-anchor="middle" font-size="8.3">Automatizados</text>
+  <rect x="382.5" y="350.5" width="94" height="24" fill="#fff" stroke="#000"/>
+  <text x="429" y="366" text-anchor="middle" font-size="8.3">Carga</text>
+  <rect x="481.5" y="350.5" width="94" height="24" fill="#fff" stroke="#000"/>
+  <text x="528" y="366" text-anchor="middle" font-size="8.3">Segurança</text>
+  <line x1="15" y1="396" x2="30" y2="396" stroke="#000"/>
+  <line x1="170" y1="396" x2="481" y2="396" stroke="#000"/>
+  <rect x="30.5" y="384.5" width="140" height="24" fill="#fff" stroke="#000"/>
+  <text x="36" y="400" font-weight="700">1.11 Implantação</text>
+  <rect x="184.5" y="384.5" width="94" height="24" fill="#fff" stroke="#000"/>
+  <text x="231" y="400" text-anchor="middle" font-size="8.3">Publicação AWS</text>
+  <rect x="283.5" y="384.5" width="94" height="24" fill="#fff" stroke="#000"/>
+  <text x="330" y="400" text-anchor="middle" font-size="8.3">Manual</text>
+  <rect x="382.5" y="384.5" width="94" height="24" fill="#fff" stroke="#000"/>
+  <text x="429" y="400" text-anchor="middle" font-size="8.3">Treinamento</text>
+  <rect x="481.5" y="384.5" width="94" height="24" fill="#fff" stroke="#000"/>
+  <text x="528" y="400" text-anchor="middle" font-size="8.3">Aceite</text>
+</svg>

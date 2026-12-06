@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="640" height="430" viewBox="0 0 640 430" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif" font-size="8.5" fill="#000">
+  <defs>
+    <marker id="mSq2" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z"/></marker>
+    <marker id="mSr2" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10" fill="none" stroke="#000"/></marker>
+  </defs>
+  <g fill="none" stroke="#000">
+    <circle cx="40" cy="12" r="6"/><line x1="40" y1="18" x2="40" y2="32"/><line x1="32" y1="23" x2="48" y2="23"/><line x1="40" y1="32" x2="34" y2="42"/><line x1="40" y1="32" x2="46" y2="42"/>
+  </g>
+  <g fill="#fff" stroke="#000">
+    <rect x="88" y="10" width="84" height="34"/><rect x="183" y="10" width="84" height="34"/><rect x="278" y="10" width="84" height="34"/>
+    <rect x="373" y="10" width="84" height="34"/><rect x="468" y="10" width="84" height="34"/><rect x="553" y="10" width="84" height="34"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="40" y="54">Atendente</text>
+    <text x="130" y="24">:Tela</text><text x="130" y="36">Detalhe</text>
+    <text x="225" y="24">:Solicitacao</text><text x="225" y="36">Controller</text>
+    <text x="320" y="24">:Solicitacao</text><text x="320" y="36">Service</text>
+    <text x="415" y="24">:Solicitacao</text><text x="415" y="36">Repository</text>
+    <text x="510" y="24">:Cache</text><text x="510" y="36">(Redis)</text>
+    <text x="595" y="24">:Canal</text><text x="595" y="36">WebSocket</text>
+  </g>
+  <g stroke="#000" stroke-dasharray="3 3">
+    <line x1="40" y1="58" x2="40" y2="420"/><line x1="130" y1="44" x2="130" y2="420"/><line x1="225" y1="44" x2="225" y2="420"/>
+    <line x1="320" y1="44" x2="320" y2="420"/><line x1="415" y1="44" x2="415" y2="420"/><line x1="510" y1="44" x2="510" y2="420"/><line x1="595" y1="44" x2="595" y2="420"/>
+  </g>
+  <g fill="#fff" stroke="#000">
+    <rect x="126" y="76" width="8" height="322"/><rect x="221" y="102" width="8" height="280"/><rect x="316" y="128" width="8" height="240"/>
+  </g>
+  <!-- alt -->
+  <g fill="none" stroke="#000">
+    <rect x="200" y="166" width="430" height="204"/>
+    <path d="M200,166 L238,166 L238,176 L230,184 L200,184"/>
+    <line x1="200" y1="318" x2="630" y2="318" stroke-dasharray="5 3"/>
+  </g>
+  <text x="205" y="179" font-weight="700">alt</text>
+  <text x="244" y="180">[usuário é responsável, gerente ou administrador]</text>
+  <text x="206" y="330">[sem permissão]</text>
+  <g stroke="#000">
+    <line x1="40" y1="80" x2="125" y2="80" marker-end="url(#mSq2)"/>
+    <line x1="134" y1="106" x2="220" y2="106" marker-end="url(#mSq2)"/>
+    <line x1="229" y1="132" x2="315" y2="132" marker-end="url(#mSq2)"/>
+    <polyline points="324,146 345,146 345,158 325,158" fill="none" marker-end="url(#mSq2)"/>
+    <line x1="324" y1="204" x2="410" y2="204" marker-end="url(#mSq2)"/>
+    <line x1="324" y1="230" x2="505" y2="230" marker-end="url(#mSq2)"/>
+    <line x1="324" y1="256" x2="590" y2="256" marker-end="url(#mSq2)"/>
+    <line x1="595" y1="276" x2="135" y2="276" stroke-dasharray="4 3" marker-end="url(#mSr2)"/>
+    <line x1="316" y1="302" x2="230" y2="302" stroke-dasharray="4 3" marker-end="url(#mSr2)"/>
+    <line x1="316" y1="346" x2="230" y2="346" stroke-dasharray="4 3" marker-end="url(#mSr2)"/>
+    <line x1="221" y1="392" x2="135" y2="392" stroke-dasharray="4 3" marker-end="url(#mSr2)"/>
+  </g>
+  <g>
+    <text x="44" y="76">1: escolher novo status</text>
+    <text x="138" y="102">2: PATCH /status</text>
+    <text x="233" y="128">3: alterarStatus(protocolo, novo, usuario)</text>
+    <text x="350" y="156">4: verificar permissão (RN05) e transição</text>
+    <text x="328" y="200">5: salvar status e histórico</text>
+    <text x="328" y="226">6: invalidar(historico, protocolo)</text>
+    <text x="328" y="252">7: enviar(StatusAlterado)</text>
+    <text x="350" y="272">8: atualizar telas abertas</text>
+    <text x="238" y="298">9: solicitação atualizada</text>
+    <text x="238" y="342">9': acesso negado</text>
+    <text x="140" y="388">10: 200 OK ou 403 Forbidden</text>
+  </g>
+</svg>

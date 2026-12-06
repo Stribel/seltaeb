@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="630" height="560" viewBox="0 0 630 560" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif" font-size="9" fill="#000">
+  <defs><marker id="mAt" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z"/></marker></defs>
+  <g fill="none" stroke="#000">
+    <rect x="1" y="1" width="628" height="556"/>
+    <line x1="210" y1="1" x2="210" y2="557"/><line x1="420" y1="1" x2="420" y2="557"/><line x1="1" y1="25" x2="629" y2="25"/>
+  </g>
+  <g font-weight="700" text-anchor="middle" font-size="10"><text x="105" y="17">Cliente</text><text x="315" y="17">Sistema</text><text x="525" y="17">Atendente</text></g>
+  <!-- nós -->
+  <circle cx="105" cy="45" r="8"/>
+  <g fill="#fff" stroke="#000">
+    <rect x="30" y="68" width="150" height="34" rx="10"/>
+    <rect x="240" y="68" width="150" height="34" rx="10"/>
+    <polygon points="315,125 345,145 315,165 285,145"/>
+    <rect x="30" y="128" width="150" height="34" rx="10"/>
+    <rect x="240" y="185" width="150" height="34" rx="10"/>
+    <rect x="240" y="242" width="150" height="34" rx="10"/>
+    <rect x="450" y="242" width="150" height="34" rx="10"/>
+    <rect x="450" y="302" width="150" height="34" rx="10"/>
+    <polygon points="525,354 568,378 525,402 482,378"/>
+    <rect x="240" y="361" width="150" height="34" rx="10"/>
+    <rect x="30" y="361" width="150" height="34" rx="10"/>
+    <rect x="450" y="428" width="150" height="34" rx="10"/>
+    <rect x="240" y="428" width="150" height="34" rx="10"/>
+    <rect x="30" y="428" width="150" height="34" rx="10"/>
+  </g>
+  <circle cx="105" cy="515" r="10" fill="none" stroke="#000"/><circle cx="105" cy="515" r="6"/>
+  <g text-anchor="middle">
+    <text x="105" y="82">Preencher dados da</text><text x="105" y="94">solicitação</text>
+    <text x="315" y="88">Validar dados</text>
+    <text x="315" y="148" font-size="8">Válidos?</text>
+    <text x="105" y="148">Corrigir dados</text>
+    <text x="315" y="199">Gerar protocolo e</text><text x="315" y="211">calcular prazos do SLA</text>
+    <text x="315" y="262">Notificar atendentes</text>
+    <text x="525" y="262">Assumir solicitação</text>
+    <text x="525" y="322">Atender solicitação</text>
+    <text x="525" y="374" font-size="7.5">Precisa de</text><text x="525" y="384" font-size="7.5">informação?</text>
+    <text x="315" y="375">Status Aguardando cliente</text><text x="315" y="387">(SLA pausado)</text>
+    <text x="105" y="382">Responder ao atendente</text>
+    <text x="525" y="448">Finalizar solicitação</text>
+    <text x="315" y="442">Registrar histórico e</text><text x="315" y="454">notificar o cliente</text>
+    <text x="105" y="448">Consultar o resultado</text>
+  </g>
+  <!-- fluxos -->
+  <g stroke="#000" fill="none">
+    <line x1="105" y1="53" x2="105" y2="67" marker-end="url(#mAt)"/>
+    <line x1="180" y1="85" x2="239" y2="85" marker-end="url(#mAt)"/>
+    <line x1="315" y1="102" x2="315" y2="124" marker-end="url(#mAt)"/>
+    <line x1="285" y1="145" x2="181" y2="145" marker-end="url(#mAt)"/>
+    <line x1="105" y1="128" x2="105" y2="103" marker-end="url(#mAt)"/>
+    <line x1="315" y1="165" x2="315" y2="184" marker-end="url(#mAt)"/>
+    <line x1="315" y1="219" x2="315" y2="241" marker-end="url(#mAt)"/>
+    <line x1="390" y1="259" x2="449" y2="259" marker-end="url(#mAt)"/>
+    <line x1="525" y1="276" x2="525" y2="301" marker-end="url(#mAt)"/>
+    <line x1="525" y1="336" x2="525" y2="353" marker-end="url(#mAt)"/>
+    <line x1="482" y1="378" x2="391" y2="378" marker-end="url(#mAt)"/>
+    <line x1="240" y1="378" x2="181" y2="378" marker-end="url(#mAt)"/>
+    <polyline points="105,361 105,319 449,319" marker-end="url(#mAt)"/>
+    <line x1="525" y1="402" x2="525" y2="427" marker-end="url(#mAt)"/>
+    <line x1="450" y1="445" x2="391" y2="445" marker-end="url(#mAt)"/>
+    <line x1="240" y1="445" x2="181" y2="445" marker-end="url(#mAt)"/>
+    <line x1="105" y1="462" x2="105" y2="504" marker-end="url(#mAt)"/>
+  </g>
+  <g font-size="8"><text x="232" y="140">[não]</text><text x="320" y="178">[sim]</text><text x="448" y="372">[sim]</text><text x="530" y="414">[não]</text></g>
+</svg>

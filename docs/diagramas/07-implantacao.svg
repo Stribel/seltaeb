@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="640" height="430" viewBox="0 0 640 430" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif" font-size="9" fill="#000">
+  <defs><marker id="mIm" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10" fill="none" stroke="#000"/></marker></defs>
+  <g fill="#fff" stroke="#000">
+    <!-- dispositivo usuário -->
+    <rect x="20" y="40" width="140" height="80"/>
+    <!-- GitHub -->
+    <rect x="20" y="300" width="140" height="80"/>
+  </g>
+  <!-- nuvem AWS -->
+  <rect x="210" y="10" width="420" height="410" fill="none" stroke="#000" stroke-dasharray="6 4"/>
+  <text x="220" y="26" font-weight="700">«cloud» AWS - região São Paulo (sa-east-1)</text>
+  <g fill="#fff" stroke="#000">
+    <!-- EC2 -->
+    <rect x="230" y="50" width="230" height="200"/>
+    <rect x="245" y="88" width="200" height="150" stroke-dasharray="3 2"/>
+    <rect x="255" y="110" width="180" height="30"/><rect x="255" y="150" width="180" height="40"/><rect x="255" y="198" width="180" height="30"/>
+    <!-- RDS -->
+    <rect x="230" y="290" width="170" height="60"/>
+    <!-- S3 -->
+    <rect x="490" y="60" width="125" height="50"/>
+    <!-- SES -->
+    <rect x="490" y="140" width="125" height="50"/>
+    <!-- backups -->
+    <rect x="440" y="290" width="175" height="60"/>
+  </g>
+  <g>
+    <text x="28" y="56" font-weight="700">«device»</text><text x="28" y="70" font-weight="700">Computador ou celular</text><text x="28" y="88">Navegador web</text><text x="28" y="102">(front-end SELTAEB)</text>
+    <text x="28" y="316" font-weight="700">«node» GitHub</text><text x="28" y="332">Repositório seltaeb</text><text x="28" y="346">GitHub Actions: build,</text><text x="28" y="360">testes e imagem Docker</text>
+    <text x="238" y="66" font-weight="700">«node» Servidor EC2 t3.small</text><text x="238" y="80">Linux, sub-rede pública</text>
+    <text x="250" y="102" font-weight="700">«execution environment» Docker</text>
+    <text x="262" y="122" font-weight="700">Nginx</text><text x="262" y="134">proxy reverso, HTTPS</text>
+    <text x="262" y="164" font-weight="700">seltaeb-app.jar</text><text x="262" y="176">Spring Boot (API, WebSocket,</text><text x="262" y="186">agendador de SLA)</text>
+    <text x="262" y="210" font-weight="700">Redis</text><text x="262" y="222">cache</text>
+    <text x="238" y="306" font-weight="700">«node» Amazon RDS</text><text x="238" y="320">PostgreSQL db.t4g.micro</text><text x="238" y="334">sub-rede privada, criptografado</text>
+    <text x="498" y="78" font-weight="700">Amazon S3</text><text x="498" y="92">anexos (privado,</text><text x="498" y="104">criptografado)</text>
+    <text x="498" y="158" font-weight="700">Amazon SES</text><text x="498" y="172">envio de e-mails</text>
+    <text x="448" y="306" font-weight="700">Backups</text><text x="448" y="320">snapshot diário do RDS (7 dias)</text><text x="448" y="334">e exportação anual para</text><text x="448" y="346">S3 Glacier (retenção RN01)</text>
+  </g>
+  <g stroke="#000" fill="none">
+    <line x1="170" y1="80" x2="254" y2="122" marker-end="url(#mIm)"/>
+    <line x1="345" y1="140" x2="345" y2="149" marker-end="url(#mIm)"/>
+    <line x1="345" y1="190" x2="345" y2="197" marker-end="url(#mIm)"/>
+    <line x1="315" y1="250" x2="315" y2="279" marker-end="url(#mIm)"/>
+    <line x1="461" y1="120" x2="489" y2="90" marker-end="url(#mIm)"/>
+    <line x1="461" y1="170" x2="489" y2="165" marker-end="url(#mIm)"/>
+    <line x1="400" y1="320" x2="439" y2="320" marker-end="url(#mIm)"/>
+    <line x1="170" y1="335" x2="229" y2="230" marker-end="url(#mIm)"/>
+  </g>
+  <g font-size="8"><text x="160" y="108" transform="rotate(27 160 108)">HTTPS / WSS (443)</text><text x="320" y="268">JDBC/TLS (5432)</text><text x="178" y="300" transform="rotate(-61 178 300)">deploy via SSH</text></g>
+</svg>
