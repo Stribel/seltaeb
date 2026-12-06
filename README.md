@@ -10,25 +10,38 @@ Hoje a empresa cliente tem informações, atendimentos e protocolos desorganizad
 
 ## Objetivo do sistema
 
-- Reunir em um banco de dados relacional os dados de atendimento, os contatos, as anotações e o conhecimento da empresa.
-- Importar os dados das planilhas e dos sistemas legados (prioridade inicial).
-- Oferecer canais de comunicação com o cliente dentro da própria plataforma.
+- Reunir em um banco de dados relacional os chamados, os clientes e os usuários da empresa.
+- Importar os dados das planilhas atuais (prioridade inicial).
+- Acompanhar o ciclo de vida de cada chamado, com perfis de acesso, prazos de SLA e avisos em tempo real.
+- Garantir a conformidade com a LGPD.
 
-## Requisitos do escopo inicial
+## Requisitos
 
-| ID    | Requisito                                  | Caso de uso | Prioridade |
-|-------|--------------------------------------------|-------------|------------|
-| RF01  | Cadastrar usuário                          | UC001       | Alta       |
-| RF02  | Solicitar serviço                          | UC002       | Alta       |
-| RF03  | Consultar andamento de uma solicitação     | UC003       | Alta       |
-| RF04  | Atualizar status de solicitações           | UC004       | Média      |
-| RF05  | Emitir relatórios (PDF / Excel)            | UC005       | Média      |
-| RF06  | Controlar permissões por perfil de acesso  | -           | Alta       |
-| RNF01 | Conformidade com a LGPD                    | -           | Alta       |
-| RNF02 | Respostas em até 5 segundos                | -           | Média      |
-| RNF03 | Interface acessível, intuitiva e responsiva | -          | Baixa      |
+| ID    | Requisito                                   | Caso de uso | Prioridade |
+|-------|---------------------------------------------|-------------|------------|
+| RF01  | Cadastrar usuário                           | UC001       | Alta       |
+| RF02  | Solicitar serviço                           | UC002       | Alta       |
+| RF03  | Consultar andamento de uma solicitação      | UC003       | Alta       |
+| RF04  | Atualizar status de solicitações            | UC004       | Média      |
+| RF05  | Emitir relatórios (PDF / Excel)             | UC005       | Média      |
+| RF06  | Controlar permissões por perfil de acesso   | UC006       | Alta       |
+| RF07  | Autenticar usuário                          | UC007       | Alta       |
+| RF08  | Atribuir responsável                        | UC008       | Alta       |
+| RF09  | Comentar e anexar arquivos                  | UC009       | Média      |
+| RF10  | Controlar prazos de SLA                     | UC010       | Alta       |
+| RF11  | Enviar notificações                         | UC012       | Média      |
+| RF12  | Importar dados legados                      | UC011       | Alta       |
+| RNF01 | Conformidade com a LGPD                     | -           | Alta       |
+| RNF02 | Desempenho (operações em até 5 segundos)    | -           | Média      |
+| RNF03 | Usabilidade e acessibilidade                | -           | Baixa      |
+| RNF04 | Segurança                                   | -           | Alta       |
+| RNF05 | Disponibilidade                             | -           | Média      |
+| RNF06 | Rastreabilidade e auditoria                 | -           | Alta       |
+| RNF07 | Portabilidade                               | -           | Baixa      |
 
-**Atores:** Cliente, Administrador e Gerente.
+**Atores:** Cliente, Atendente, Gerente e Administrador.
+
+A especificação completa (regras de negócio, critérios de aceitação, diagramas UML, arquitetura e planejamento) está em [docs/AV4_SELTAEB.pdf](docs/AV4_SELTAEB.pdf). Os protótipos estão no [Figma](https://www.figma.com/design/tLDtUUxeBhYlLJlosXiW7c).
 
 ## Stack (Technology Radar)
 
@@ -39,16 +52,23 @@ Hoje a empresa cliente tem informações, atendimentos e protocolos desorganizad
 | PostgreSQL (AWS RDS) | Banco de dados relacional principal         | Avaliar           |
 | Redis                | Cache do histórico de solicitações (RF03)   | Experimentar      |
 
-Tecnologias previstas para a implementação (decididas na AV3):
+Tecnologias previstas para a implementação:
 
-| Tecnologia                      | Uso                                                        |
-|---------------------------------|------------------------------------------------------------|
-| Java 21 + Spring Boot 3         | API REST, regras de negócio e segurança (Spring Security)  |
-| Maven                           | Build e gerenciamento de dependências                      |
-| Spring Data JPA + Flyway        | Acesso ao PostgreSQL e versionamento do esquema do banco   |
-| HTML, CSS e JavaScript          | Telas web responsivas, consumindo a API REST               |
-| JUnit 5, Mockito, Testcontainers| Testes unitários e de integração                           |
-| GitHub Actions                  | Integração contínua (build e testes a cada pull request)   |
+| Tecnologia                        | Uso                                                       |
+|-----------------------------------|-----------------------------------------------------------|
+| Java 27 + Spring Boot 4.2         | API REST, regras de negócio e segurança (Spring Security) |
+| Maven                             | Build e gerenciamento de dependências                     |
+| Spring Data JPA                   | Acesso ao banco de dados                                  |
+| Spring WebSocket                  | Atualização das telas em tempo real                       |
+| Apache POI e OpenPDF              | Relatórios em Excel e PDF                                 |
+| PostgreSQL 18 (Amazon RDS)        | Banco de dados relacional                                 |
+| Redis 8.2                         | Cache do histórico de solicitações                        |
+| HTML, CSS e JavaScript            | Telas web responsivas, consumindo a API REST              |
+| JUnit 5, Mockito, Testcontainers  | Testes de unidade e de integração                         |
+| k6 e OWASP ZAP                    | Testes de carga e de segurança                            |
+| Docker                            | Ambiente padronizado de desenvolvimento e produção        |
+| AWS (EC2, RDS, S3, SES)           | Hospedagem, banco, anexos e envio de e-mails              |
+| GitHub Actions                    | Integração contínua (build e testes a cada pull request)  |
 
 Ferramentas de apoio: GitHub (versionamento), Draw.io (UML), Figma (protótipos) e ClickUp (gestão).
 
@@ -57,7 +77,8 @@ Ferramentas de apoio: GitHub (versionamento), Draw.io (UML), Figma (protótipos)
 ```
 .
 ├── config/            # Configurações (.env.example: modelo das variáveis de ambiente, sem credenciais reais)
-├── docs/              # Documentação do projeto (requisitos, modelagem, decisões)
+├── docs/              # Documentação do projeto (AV3_SELTAEB.pdf e AV4_SELTAEB.pdf)
+│   └── diagramas/     # Fonte editável (SVG) dos diagramas UML, da implantação e da EAP
 ├── src/               # Código-fonte da aplicação (back-end Java)
 ├── tests/             # Testes automatizados
 ├── .gitignore
@@ -77,14 +98,13 @@ Ferramentas de apoio: GitHub (versionamento), Draw.io (UML), Figma (protótipos)
 - entregas das avaliações nomeadas com a sigla da avaliação e o nome do projeto (ex.: `AV3_SELTAEB.pdf`);
 - pacotes Java no formato `br.com.seltaeb.<modulo>.<camada>`;
 - classes Java em PascalCase com o sufixo da camada (ex.: `SolicitacaoService`);
-- testes com o sufixo `Test`;
-- migrações do banco no padrão Flyway (ex.: `V1__cria_tabela_usuario.sql`).
+- testes com o sufixo `Test`.
 
 **Segurança:** nunca versionar `.env`, senhas, tokens ou dados reais de clientes (LGPD).
 
 ## Como começar
 
-Pré-requisitos: Git, JDK 21, Maven e Docker.
+Pré-requisitos: Git, JDK 27, Maven e Docker.
 
 1. Clone o repositório:
 
